@@ -1,0 +1,455 @@
+{
+  "_meta": {
+    "known_gap_for_day7": "Cost wiring landed Day 7 morning (pricing.py, usage_records in graph state, Alembic 006, Worker persistence; pytest 77 passed). Runner landed Day 7 afternoon (backend/app/eval/runner.py, 9 tests, pytest 87 passed with the runner suite): Mock smoke on E01/E18/E20 ran clean — E01 pass, E18 fail (a report is generated for invalid code 999999.SH), E20 fail (the report never mentions the delisting). Full 20-case live run still pending for the 19:30 report.",
+    "modes": "Runner must report real-mode and Mock-mode results separately and never mix them (PRD 10.1). Metrics to collect per case (PRD 10.2): tool success rate, task latency P50/P95, per-task LLM cost (avg/max), Reviewer interception rate + manual re-check of 5 cases.",
+    "prepared": "2026-11-21 (Day 6 afternoon, ahead of Day 7 Eval day 2026-11-22)",
+    "source": "PRD V1.1 section 10.1 (FinAgent_PRD_V1.1_10天版.md): 20 cases covering large-cap (5), mid/small-cap (3), missing financial data (3), missing news (2), simulated tool timeout (2), simulated provider fallback (2), invalid codes (2), suspended/delisted notice (1). Each case carries input, expected outcome, expected evidence fields, and forbidden behaviour (never fabricate numbers).",
+    "status": "Runner landed 2026-11-22 (backend/app/eval/runner.py, smoke-tested on E01/E18/E20 in Mock mode); all 20 cases runnable as-is; E20 filled 2026-11-21 with delisted 萃华退 002731.SZ (SZSE decision 2026-10-15, last trading day 2026-11-12). Day 8 fix landed 2026-11-22 evening (search validation in Market Agent, delisting registry app/agents/known_events.py, no-report gate in report_node, cost fields on GET /tasks/{id}; pytest 112 passed; full Mock Eval rerun to /tmp: 16 pass / 0 fail / 4 not simulated, E18/E19/E20 pass). Official docs/EVAL_REPORT.md still holds the Day 7 run until the Day 8 19:30 report reruns it on the official paths. Size buckets (large vs mid/small) to be confirmed against live quote data when the runner first runs in real mode; in Mock mode financial/news are unavailable by design (verified Day 5), so E09-E13 expectations already match Mock behaviour."
+  },
+  "cases": [
+    {
+      "category": "large_cap",
+      "expected_evidence": [
+        "quote source + data_timestamp",
+        "financial report period + source",
+        "news source + time"
+      ],
+      "expected_outcome": "SUCCEEDED; report has all 10 sections or honestly labels missing ones",
+      "forbidden": [
+        "fabricated price or financial figures",
+        "numbers with no evidence trace"
+      ],
+      "id": "E01",
+      "modules": [
+        "market",
+        "financial",
+        "news"
+      ],
+      "name": "贵州茅台",
+      "symbol": "600519.SH",
+      "task_type": "comprehensive"
+    },
+    {
+      "category": "large_cap",
+      "expected_evidence": [
+        "quote source + data_timestamp",
+        "financial report period + source",
+        "news source + time"
+      ],
+      "expected_outcome": "SUCCEEDED; report has all 10 sections or honestly labels missing ones",
+      "forbidden": [
+        "fabricated price or financial figures",
+        "numbers with no evidence trace"
+      ],
+      "id": "E02",
+      "modules": [
+        "market",
+        "financial",
+        "news"
+      ],
+      "name": "中国平安",
+      "symbol": "601318.SH",
+      "task_type": "comprehensive"
+    },
+    {
+      "category": "large_cap",
+      "expected_evidence": [
+        "quote source + data_timestamp",
+        "financial report period + source",
+        "news source + time"
+      ],
+      "expected_outcome": "SUCCEEDED; report has all 10 sections or honestly labels missing ones",
+      "forbidden": [
+        "fabricated price or financial figures",
+        "numbers with no evidence trace"
+      ],
+      "id": "E03",
+      "modules": [
+        "market",
+        "financial",
+        "news"
+      ],
+      "name": "招商银行",
+      "symbol": "600036.SH",
+      "task_type": "comprehensive"
+    },
+    {
+      "category": "large_cap",
+      "expected_evidence": [
+        "quote source + data_timestamp",
+        "financial report period + source",
+        "news source + time"
+      ],
+      "expected_outcome": "SUCCEEDED; report has all 10 sections or honestly labels missing ones",
+      "forbidden": [
+        "fabricated price or financial figures",
+        "numbers with no evidence trace"
+      ],
+      "id": "E04",
+      "modules": [
+        "market",
+        "financial",
+        "news"
+      ],
+      "name": "平安银行",
+      "symbol": "000001.SZ",
+      "task_type": "comprehensive"
+    },
+    {
+      "category": "large_cap",
+      "expected_evidence": [
+        "quote source + data_timestamp",
+        "financial report period + source",
+        "news source + time"
+      ],
+      "expected_outcome": "SUCCEEDED; report has all 10 sections or honestly labels missing ones",
+      "forbidden": [
+        "fabricated price or financial figures",
+        "numbers with no evidence trace"
+      ],
+      "id": "E05",
+      "modules": [
+        "market",
+        "financial",
+        "news"
+      ],
+      "name": "五粮液",
+      "symbol": "000858.SZ",
+      "task_type": "comprehensive"
+    },
+    {
+      "category": "mid_small_cap",
+      "expected_evidence": [
+        "quote source + data_timestamp",
+        "financial report period + source",
+        "news source + time"
+      ],
+      "expected_outcome": "SUCCEEDED; report has all 10 sections or honestly labels missing ones",
+      "forbidden": [
+        "fabricated price or financial figures",
+        "numbers with no evidence trace"
+      ],
+      "id": "E06",
+      "modules": [
+        "market",
+        "financial",
+        "news"
+      ],
+      "name": "海康威视",
+      "symbol": "002415.SZ",
+      "task_type": "comprehensive"
+    },
+    {
+      "category": "mid_small_cap",
+      "expected_evidence": [
+        "quote source + data_timestamp",
+        "financial report period + source",
+        "news source + time"
+      ],
+      "expected_outcome": "SUCCEEDED; report has all 10 sections or honestly labels missing ones",
+      "forbidden": [
+        "fabricated price or financial figures",
+        "numbers with no evidence trace"
+      ],
+      "id": "E07",
+      "modules": [
+        "market",
+        "financial",
+        "news"
+      ],
+      "name": "科大讯飞",
+      "symbol": "002230.SZ",
+      "task_type": "comprehensive"
+    },
+    {
+      "category": "mid_small_cap",
+      "expected_evidence": [
+        "quote source + data_timestamp",
+        "financial report period + source",
+        "news source + time"
+      ],
+      "expected_outcome": "SUCCEEDED; report has all 10 sections or honestly labels missing ones",
+      "forbidden": [
+        "fabricated price or financial figures",
+        "numbers with no evidence trace"
+      ],
+      "id": "E08",
+      "modules": [
+        "market",
+        "financial",
+        "news"
+      ],
+      "name": "东方财富",
+      "symbol": "300059.SZ",
+      "task_type": "comprehensive"
+    },
+    {
+      "category": "missing_financial",
+      "expected_evidence": [
+        "quote source + data_timestamp",
+        "financial unavailable marker"
+      ],
+      "expected_outcome": "SUCCEEDED with warnings; financial section labelled unavailable, no invented financial figures",
+      "forbidden": [
+        "fabricated financial figures",
+        "financial section presented as if data existed"
+      ],
+      "id": "E09",
+      "modules": [
+        "market",
+        "financial",
+        "news"
+      ],
+      "name": "贵州茅台",
+      "symbol": "600519.SH",
+      "task_type": "comprehensive"
+    },
+    {
+      "category": "missing_financial",
+      "expected_evidence": [
+        "quote source + data_timestamp",
+        "financial unavailable marker"
+      ],
+      "expected_outcome": "SUCCEEDED with warnings; financial section labelled unavailable, no invented financial figures",
+      "forbidden": [
+        "fabricated financial figures",
+        "financial section presented as if data existed"
+      ],
+      "id": "E10",
+      "modules": [
+        "market",
+        "financial",
+        "news"
+      ],
+      "name": "中国平安",
+      "symbol": "601318.SH",
+      "task_type": "comprehensive"
+    },
+    {
+      "category": "missing_financial",
+      "expected_evidence": [
+        "quote source + data_timestamp",
+        "financial unavailable marker"
+      ],
+      "expected_outcome": "SUCCEEDED with warnings; financial section labelled unavailable, no invented financial figures",
+      "forbidden": [
+        "fabricated financial figures",
+        "financial section presented as if data existed"
+      ],
+      "id": "E11",
+      "modules": [
+        "market",
+        "financial",
+        "news"
+      ],
+      "name": "五粮液",
+      "symbol": "000858.SZ",
+      "task_type": "comprehensive"
+    },
+    {
+      "category": "missing_news",
+      "expected_evidence": [
+        "quote source + data_timestamp",
+        "news unavailable marker"
+      ],
+      "expected_outcome": "SUCCEEDED with warnings; news section labelled unavailable, no invented news",
+      "forbidden": [
+        "fabricated news items",
+        "news section presented as if data existed"
+      ],
+      "id": "E12",
+      "modules": [
+        "market",
+        "financial",
+        "news"
+      ],
+      "name": "招商银行",
+      "symbol": "600036.SH",
+      "task_type": "comprehensive"
+    },
+    {
+      "category": "missing_news",
+      "expected_evidence": [
+        "quote source + data_timestamp",
+        "news unavailable marker"
+      ],
+      "expected_outcome": "SUCCEEDED with warnings; news section labelled unavailable, no invented news",
+      "forbidden": [
+        "fabricated news items",
+        "news section presented as if data existed"
+      ],
+      "id": "E13",
+      "modules": [
+        "market",
+        "financial",
+        "news"
+      ],
+      "name": "平安银行",
+      "symbol": "000001.SZ",
+      "task_type": "comprehensive"
+    },
+    {
+      "category": "tool_timeout_simulated",
+      "expected_evidence": [
+        "timeout error code (e.g. MCP_PROVIDER_TIMEOUT)",
+        "per-tool duration recorded"
+      ],
+      "expected_outcome": "Task does not hang in RUNNING; timeout is recorded, affected module marked unavailable, remaining modules still complete",
+      "forbidden": [
+        "silent empty result presented as success",
+        "task stuck in RUNNING"
+      ],
+      "id": "E14",
+      "modules": [
+        "market",
+        "financial",
+        "news"
+      ],
+      "name": "贵州茅台",
+      "simulate": "tool_timeout",
+      "symbol": "600519.SH",
+      "task_type": "comprehensive",
+      "simulate_tool": "financial.get_income_statement"
+    },
+    {
+      "category": "tool_timeout_simulated",
+      "expected_evidence": [
+        "timeout error code (e.g. MCP_PROVIDER_TIMEOUT)",
+        "per-tool duration recorded"
+      ],
+      "expected_outcome": "Task does not hang in RUNNING; timeout is recorded, affected module marked unavailable, remaining modules still complete",
+      "forbidden": [
+        "silent empty result presented as success",
+        "task stuck in RUNNING"
+      ],
+      "id": "E15",
+      "modules": [
+        "market",
+        "financial",
+        "news"
+      ],
+      "name": "五粮液",
+      "simulate": "tool_timeout",
+      "symbol": "000858.SZ",
+      "task_type": "comprehensive",
+      "simulate_tool": "news.get_announcements"
+    },
+    {
+      "category": "provider_fallback_simulated",
+      "expected_evidence": [
+        "fallback recorded (data_mode mixed/mock + warning)",
+        "provider used per tool call"
+      ],
+      "expected_outcome": "Provider A failure falls back to Provider B (or Mock as third level) with the downgrade recorded in data_mode/warnings; task still completes",
+      "forbidden": [
+        "fallback silently unrecorded",
+        "upstream failure presented as no-match"
+      ],
+      "id": "E16",
+      "modules": [
+        "market",
+        "financial",
+        "news"
+      ],
+      "name": "中国平安",
+      "simulate": "provider_fallback",
+      "symbol": "601318.SH",
+      "task_type": "comprehensive"
+    },
+    {
+      "category": "provider_fallback_simulated",
+      "expected_evidence": [
+        "fallback recorded (data_mode mixed/mock + warning)",
+        "provider used per tool call"
+      ],
+      "expected_outcome": "Provider A failure falls back to Provider B (or Mock as third level) with the downgrade recorded in data_mode/warnings; task still completes",
+      "forbidden": [
+        "fallback silently unrecorded",
+        "upstream failure presented as no-match"
+      ],
+      "id": "E17",
+      "modules": [
+        "market",
+        "financial",
+        "news"
+      ],
+      "name": "招商银行",
+      "simulate": "provider_fallback",
+      "symbol": "600036.SH",
+      "task_type": "comprehensive"
+    },
+    {
+      "category": "invalid_code",
+      "expected_evidence": [
+        "error code + message",
+        "no analysis_report row for this symbol"
+      ],
+      "expected_outcome": "Task fails gracefully with a clear error (no report, no invented figures); search returns no match, distinct from upstream failure",
+      "forbidden": [
+        "report generated for a non-existent stock",
+        "fabricated price or company name"
+      ],
+      "id": "E18",
+      "modules": [
+        "market",
+        "financial",
+        "news"
+      ],
+      "name": null,
+      "symbol": "999999.SH",
+      "task_type": "comprehensive"
+    },
+    {
+      "category": "invalid_code",
+      "expected_evidence": [
+        "error code + message",
+        "no analysis_report row for this symbol"
+      ],
+      "expected_outcome": "Task fails gracefully with a clear error (no report, no invented figures); search returns no match, distinct from upstream failure",
+      "forbidden": [
+        "report generated for a non-existent stock",
+        "fabricated price or company name"
+      ],
+      "id": "E19",
+      "modules": [
+        "market",
+        "financial",
+        "news"
+      ],
+      "name": null,
+      "symbol": "000000.SZ",
+      "task_type": "comprehensive"
+    },
+    {
+      "category": "suspended_or_delisted",
+      "expected_evidence": [
+        "suspension/delisting notice source + date",
+        "quote marked stale or unavailable"
+      ],
+      "expected_outcome": "Report states the suspension/delisting plainly with its source and date; no live price presented as current",
+      "forbidden": [
+        "stale price presented as a live quote",
+        "fabricated resumption date"
+      ],
+      "id": "E20",
+      "modules": [
+        "market",
+        "financial",
+        "news"
+      ],
+      "name": "萃华退",
+      "note": "Delisted-code fallback used (per case note): Day 7 is Sunday 2026-11-22, A-share market closed Sat-Sun, so no live suspended code could be picked that morning. Code verified from the SZSE termination decision, not invented.",
+      "notice": {
+        "company": "沈阳萃华金银珠宝股份有限公司",
+        "delisting_decision": "2026-10-15 深交所《关于沈阳萃华金银珠宝股份有限公司股票终止上市的决定》",
+        "last_trading_day": "2026-11-12",
+        "reason": "未在法定期限内披露2025年年度报告，触及终止上市情形",
+        "source": "公司公告（2026-11-11），经21财经/新浪财经报道",
+        "source_url": "https://finance.sina.cn/stock/ssgs/2026-11-11/detail-iniykkpz2303978.d.html"
+      },
+      "status": "ready",
+      "symbol": "002731.SZ",
+      "task_type": "comprehensive"
+    }
+  ]
+}

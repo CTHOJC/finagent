@@ -1,0 +1,32 @@
+# FinAgent backend dependencies, versions pinned (Day 1 baseline).
+# LangGraph / MCP SDK / LLM client versions are pinned here only as
+# placeholders for Day 2/4 wiring; do not treat presence in this file
+# as proof that the integration works.
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+pydantic==2.10.4
+pydantic-settings==2.7.0
+SQLAlchemy==2.0.36
+alembic==1.14.0
+PyMySQL==1.1.1
+celery==5.4.0
+redis==5.2.1
+httpx==0.28.1
+python-dateutil==2.9.0
+# Agent / MCP (wired Day 2 and Day 4; versions to re-verify then)
+langgraph==0.2.59
+langchain-core==0.3.34
+mcp==1.9.0
+openai==1.58.1
+# Tests
+pytest==8.3.4
+pytest-asyncio==0.25.0
+# RAG restricted edition (Day 12): Qdrant client (local mode by
+# default, server by config), fastembed local semantic model,
+# pypdf extraction, multipart uploads. minio is only imported
+# when RAG_STORAGE_BACKEND=minio (unverified vs a live server).
+qdrant-client==1.20.1
+fastembed==0.10.0
+pypdf==7.3.1
+python-multipart==0.0.34
+minio==7.2.20

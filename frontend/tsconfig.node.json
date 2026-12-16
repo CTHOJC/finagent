@@ -1,0 +1,1 @@
+{"compilerOptions":{"composite":true,"esModuleInterop":true,"forceConsistentCasingInFileNames":true,"lib":["ES2023"],"module":"ESNext","moduleResolution":"bundler","noEmit":true,"skipLibCheck":true,"strict":true,"target":"ES2022","tsBuildInfoFile":"./node_modules/.tmp/tsconfig.node.tsbuildinfo","types":["node"]},"include":["vite.config.ts"]}

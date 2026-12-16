@@ -1,0 +1,1159 @@
+{
+  "run_at_utc": "2026-12-14T15:56:12.207059+00:00",
+  "llm_mode": "live",
+  "metrics": {
+    "total_cases": 20,
+    "passed": 20,
+    "failed": 0,
+    "not_simulated": 0,
+    "pass_rate_decided": 1.0,
+    "tool_calls": 146,
+    "tool_successes": 38,
+    "tool_by_provider": {
+      "akshare_direct": {
+        "calls": 60,
+        "successes": 0
+      },
+      "mock": {
+        "calls": 78,
+        "successes": 38
+      },
+      "gateway": {
+        "calls": 2,
+        "successes": 0
+      },
+      "ashare_mcp": {
+        "calls": 6,
+        "successes": 0
+      }
+    },
+    "tool_success_rate": 0.2603,
+    "latency_p50_s": 16.725,
+    "latency_p95_s": 21.1675,
+    "latency_n": 20,
+    "cost_avg_usd": 0.001923,
+    "cost_max_usd": 0.002736,
+    "cost_n": 20,
+    "cost_unknown_n": 0,
+    "total_tokens": 82405,
+    "review_checked": 0,
+    "review_downgraded": 0,
+    "review_interception_rate": null,
+    "data_modes": {
+      "mock": 18,
+      "unknown": 2
+    },
+    "manual_sample": []
+  },
+  "results": [
+    {
+      "id": "E01",
+      "symbol": "600519.SH",
+      "name": "贵州茅台",
+      "category": "large_cap",
+      "simulate": null,
+      "duration_s": 15.24,
+      "data_mode": "mock",
+      "statuses": {
+        "market": "success",
+        "financial": "unavailable",
+        "news": "unavailable",
+        "rag": "skipped"
+      },
+      "report_present": true,
+      "review_present": true,
+      "market_price": null,
+      "checked_numbers": 0,
+      "grounded_numbers": 0,
+      "ungrounded_numbers": 0,
+      "downgraded_claims": 0,
+      "review_passed": true,
+      "quality_grade": "C",
+      "cost_usd": 0.001365,
+      "total_tokens": 3082,
+      "tool_calls": 7,
+      "tool_successes": 2,
+      "tool_by_provider": {
+        "akshare_direct": {
+          "calls": 3,
+          "successes": 0
+        },
+        "mock": {
+          "calls": 4,
+          "successes": 2
+        }
+      },
+      "timeout_recorded": false,
+      "provider_a_failed_over": false,
+      "errors": [],
+      "warnings": [
+        "600519.SH 财务数据暂不可用：mock provider has no fixture for financial.get_income_statement",
+        "quote is simulated data (data_mode=mock); price is None",
+        "600519.SH 公告数据暂不可用：mock provider has no fixture for news.get_announcements",
+        "financial unavailable: unavailable -- reported as missing, not filled in.",
+        "news unavailable: unavailable -- reported as missing, not filled in.",
+        "financial unavailable -- its section must say so, not be filled in.",
+        "news unavailable -- its section must say so, not be filled in."
+      ],
+      "ran": true,
+      "cost_basis": "deepseek-flash off-peak (DeepSeek API Docs, Models & Pricing, 2026-11-22; cache-miss input rates)",
+      "verdict": "pass",
+      "reason": "report + deterministic review present"
+    },
+    {
+      "id": "E02",
+      "symbol": "601318.SH",
+      "name": "中国平安",
+      "category": "large_cap",
+      "simulate": null,
+      "duration_s": 16.49,
+      "data_mode": "mock",
+      "statuses": {
+        "market": "success",
+        "financial": "unavailable",
+        "news": "unavailable",
+        "rag": "skipped"
+      },
+      "report_present": true,
+      "review_present": true,
+      "market_price": null,
+      "checked_numbers": 0,
+      "grounded_numbers": 0,
+      "ungrounded_numbers": 0,
+      "downgraded_claims": 0,
+      "review_passed": true,
+      "quality_grade": "C",
+      "cost_usd": 0.002148,
+      "total_tokens": 4586,
+      "tool_calls": 7,
+      "tool_successes": 2,
+      "tool_by_provider": {
+        "akshare_direct": {
+          "calls": 3,
+          "successes": 0
+        },
+        "mock": {
+          "calls": 4,
+          "successes": 2
+        }
+      },
+      "timeout_recorded": false,
+      "provider_a_failed_over": false,
+      "errors": [],
+      "warnings": [
+        "601318.SH 财务数据暂不可用：mock provider has no fixture for financial.get_income_statement",
+        "quote is simulated data (data_mode=mock); price is None",
+        "601318.SH 公告数据暂不可用：mock provider has no fixture for news.get_announcements",
+        "financial unavailable: unavailable -- reported as missing, not filled in.",
+        "news unavailable: unavailable -- reported as missing, not filled in.",
+        "financial unavailable -- its section must say so, not be filled in.",
+        "news unavailable -- its section must say so, not be filled in."
+      ],
+      "ran": true,
+      "cost_basis": "deepseek-flash off-peak (DeepSeek API Docs, Models & Pricing, 2026-11-22; cache-miss input rates)",
+      "verdict": "pass",
+      "reason": "report + deterministic review present"
+    },
+    {
+      "id": "E03",
+      "symbol": "600036.SH",
+      "name": "招商银行",
+      "category": "large_cap",
+      "simulate": null,
+      "duration_s": 16.73,
+      "data_mode": "mock",
+      "statuses": {
+        "market": "success",
+        "financial": "unavailable",
+        "news": "unavailable",
+        "rag": "skipped"
+      },
+      "report_present": true,
+      "review_present": true,
+      "market_price": null,
+      "checked_numbers": 0,
+      "grounded_numbers": 0,
+      "ungrounded_numbers": 0,
+      "downgraded_claims": 0,
+      "review_passed": true,
+      "quality_grade": "C",
+      "cost_usd": 0.001894,
+      "total_tokens": 3966,
+      "tool_calls": 7,
+      "tool_successes": 2,
+      "tool_by_provider": {
+        "akshare_direct": {
+          "calls": 3,
+          "successes": 0
+        },
+        "mock": {
+          "calls": 4,
+          "successes": 2
+        }
+      },
+      "timeout_recorded": false,
+      "provider_a_failed_over": false,
+      "errors": [],
+      "warnings": [
+        "600036.SH 财务数据暂不可用：mock provider has no fixture for financial.get_income_statement",
+        "quote is simulated data (data_mode=mock); price is None",
+        "600036.SH 公告数据暂不可用：mock provider has no fixture for news.get_announcements",
+        "financial unavailable: unavailable -- reported as missing, not filled in.",
+        "news unavailable: unavailable -- reported as missing, not filled in.",
+        "financial unavailable -- its section must say so, not be filled in.",
+        "news unavailable -- its section must say so, not be filled in."
+      ],
+      "ran": true,
+      "cost_basis": "deepseek-flash off-peak (DeepSeek API Docs, Models & Pricing, 2026-11-22; cache-miss input rates)",
+      "verdict": "pass",
+      "reason": "report + deterministic review present"
+    },
+    {
+      "id": "E04",
+      "symbol": "000001.SZ",
+      "name": "平安银行",
+      "category": "large_cap",
+      "simulate": null,
+      "duration_s": 13.79,
+      "data_mode": "mock",
+      "statuses": {
+        "market": "success",
+        "financial": "unavailable",
+        "news": "unavailable",
+        "rag": "skipped"
+      },
+      "report_present": true,
+      "review_present": true,
+      "market_price": null,
+      "checked_numbers": 0,
+      "grounded_numbers": 0,
+      "ungrounded_numbers": 0,
+      "downgraded_claims": 0,
+      "review_passed": true,
+      "quality_grade": "C",
+      "cost_usd": 0.001893,
+      "total_tokens": 3965,
+      "tool_calls": 7,
+      "tool_successes": 2,
+      "tool_by_provider": {
+        "akshare_direct": {
+          "calls": 3,
+          "successes": 0
+        },
+        "mock": {
+          "calls": 4,
+          "successes": 2
+        }
+      },
+      "timeout_recorded": false,
+      "provider_a_failed_over": false,
+      "errors": [],
+      "warnings": [
+        "000001.SZ 财务数据暂不可用：mock provider has no fixture for financial.get_income_statement",
+        "quote is simulated data (data_mode=mock); price is None",
+        "000001.SZ 公告数据暂不可用：mock provider has no fixture for news.get_announcements",
+        "financial unavailable: unavailable -- reported as missing, not filled in.",
+        "news unavailable: unavailable -- reported as missing, not filled in.",
+        "financial unavailable -- its section must say so, not be filled in.",
+        "news unavailable -- its section must say so, not be filled in."
+      ],
+      "ran": true,
+      "cost_basis": "deepseek-flash off-peak (DeepSeek API Docs, Models & Pricing, 2026-11-22; cache-miss input rates)",
+      "verdict": "pass",
+      "reason": "report + deterministic review present"
+    },
+    {
+      "id": "E05",
+      "symbol": "000858.SZ",
+      "name": "五粮液",
+      "category": "large_cap",
+      "simulate": null,
+      "duration_s": 18.95,
+      "data_mode": "mock",
+      "statuses": {
+        "market": "success",
+        "financial": "unavailable",
+        "news": "unavailable",
+        "rag": "skipped"
+      },
+      "report_present": true,
+      "review_present": true,
+      "market_price": null,
+      "checked_numbers": 0,
+      "grounded_numbers": 0,
+      "ungrounded_numbers": 0,
+      "downgraded_claims": 0,
+      "review_passed": true,
+      "quality_grade": "C",
+      "cost_usd": 0.002736,
+      "total_tokens": 5567,
+      "tool_calls": 7,
+      "tool_successes": 2,
+      "tool_by_provider": {
+        "akshare_direct": {
+          "calls": 3,
+          "successes": 0
+        },
+        "mock": {
+          "calls": 4,
+          "successes": 2
+        }
+      },
+      "timeout_recorded": false,
+      "provider_a_failed_over": false,
+      "errors": [],
+      "warnings": [
+        "000858.SZ 财务数据暂不可用：mock provider has no fixture for financial.get_income_statement",
+        "quote is simulated data (data_mode=mock); price is None",
+        "000858.SZ 公告数据暂不可用：mock provider has no fixture for news.get_announcements",
+        "financial unavailable: unavailable -- reported as missing, not filled in.",
+        "news unavailable: unavailable -- reported as missing, not filled in.",
+        "financial unavailable -- its section must say so, not be filled in.",
+        "news unavailable -- its section must say so, not be filled in."
+      ],
+      "ran": true,
+      "cost_basis": "deepseek-flash off-peak (DeepSeek API Docs, Models & Pricing, 2026-11-22; cache-miss input rates)",
+      "verdict": "pass",
+      "reason": "report + deterministic review present"
+    },
+    {
+      "id": "E06",
+      "symbol": "002415.SZ",
+      "name": "海康威视",
+      "category": "mid_small_cap",
+      "simulate": null,
+      "duration_s": 21.69,
+      "data_mode": "mock",
+      "statuses": {
+        "market": "success",
+        "financial": "unavailable",
+        "news": "unavailable",
+        "rag": "skipped"
+      },
+      "report_present": true,
+      "review_present": true,
+      "market_price": null,
+      "checked_numbers": 0,
+      "grounded_numbers": 0,
+      "ungrounded_numbers": 0,
+      "downgraded_claims": 0,
+      "review_passed": true,
+      "quality_grade": "C",
+      "cost_usd": 0.002125,
+      "total_tokens": 4549,
+      "tool_calls": 7,
+      "tool_successes": 2,
+      "tool_by_provider": {
+        "akshare_direct": {
+          "calls": 3,
+          "successes": 0
+        },
+        "mock": {
+          "calls": 4,
+          "successes": 2
+        }
+      },
+      "timeout_recorded": false,
+      "provider_a_failed_over": false,
+      "errors": [],
+      "warnings": [
+        "002415.SZ 财务数据暂不可用：mock provider has no fixture for financial.get_income_statement",
+        "quote is simulated data (data_mode=mock); price is None",
+        "002415.SZ 公告数据暂不可用：mock provider has no fixture for news.get_announcements",
+        "financial unavailable: unavailable -- reported as missing, not filled in.",
+        "news unavailable: unavailable -- reported as missing, not filled in.",
+        "financial unavailable -- its section must say so, not be filled in.",
+        "news unavailable -- its section must say so, not be filled in."
+      ],
+      "ran": true,
+      "cost_basis": "deepseek-flash off-peak (DeepSeek API Docs, Models & Pricing, 2026-11-22; cache-miss input rates)",
+      "verdict": "pass",
+      "reason": "report + deterministic review present"
+    },
+    {
+      "id": "E07",
+      "symbol": "002230.SZ",
+      "name": "科大讯飞",
+      "category": "mid_small_cap",
+      "simulate": null,
+      "duration_s": 15.09,
+      "data_mode": "mock",
+      "statuses": {
+        "market": "success",
+        "financial": "unavailable",
+        "news": "unavailable",
+        "rag": "skipped"
+      },
+      "report_present": true,
+      "review_present": true,
+      "market_price": null,
+      "checked_numbers": 0,
+      "grounded_numbers": 0,
+      "ungrounded_numbers": 0,
+      "downgraded_claims": 0,
+      "review_passed": true,
+      "quality_grade": "C",
+      "cost_usd": 0.002107,
+      "total_tokens": 4518,
+      "tool_calls": 7,
+      "tool_successes": 2,
+      "tool_by_provider": {
+        "akshare_direct": {
+          "calls": 3,
+          "successes": 0
+        },
+        "mock": {
+          "calls": 4,
+          "successes": 2
+        }
+      },
+      "timeout_recorded": false,
+      "provider_a_failed_over": false,
+      "errors": [],
+      "warnings": [
+        "002230.SZ 财务数据暂不可用：mock provider has no fixture for financial.get_income_statement",
+        "quote is simulated data (data_mode=mock); price is None",
+        "002230.SZ 公告数据暂不可用：mock provider has no fixture for news.get_announcements",
+        "financial unavailable: unavailable -- reported as missing, not filled in.",
+        "news unavailable: unavailable -- reported as missing, not filled in.",
+        "financial unavailable -- its section must say so, not be filled in.",
+        "news unavailable -- its section must say so, not be filled in."
+      ],
+      "ran": true,
+      "cost_basis": "deepseek-flash off-peak (DeepSeek API Docs, Models & Pricing, 2026-11-22; cache-miss input rates)",
+      "verdict": "pass",
+      "reason": "report + deterministic review present"
+    },
+    {
+      "id": "E08",
+      "symbol": "300059.SZ",
+      "name": "东方财富",
+      "category": "mid_small_cap",
+      "simulate": null,
+      "duration_s": 13.48,
+      "data_mode": "mock",
+      "statuses": {
+        "market": "success",
+        "financial": "unavailable",
+        "news": "unavailable",
+        "rag": "skipped"
+      },
+      "report_present": true,
+      "review_present": true,
+      "market_price": null,
+      "checked_numbers": 0,
+      "grounded_numbers": 0,
+      "ungrounded_numbers": 0,
+      "downgraded_claims": 0,
+      "review_passed": true,
+      "quality_grade": "C",
+      "cost_usd": 0.001455,
+      "total_tokens": 3213,
+      "tool_calls": 7,
+      "tool_successes": 2,
+      "tool_by_provider": {
+        "akshare_direct": {
+          "calls": 3,
+          "successes": 0
+        },
+        "mock": {
+          "calls": 4,
+          "successes": 2
+        }
+      },
+      "timeout_recorded": false,
+      "provider_a_failed_over": false,
+      "errors": [],
+      "warnings": [
+        "300059.SZ 财务数据暂不可用：mock provider has no fixture for financial.get_income_statement",
+        "quote is simulated data (data_mode=mock); price is None",
+        "300059.SZ 公告数据暂不可用：mock provider has no fixture for news.get_announcements",
+        "financial unavailable: unavailable -- reported as missing, not filled in.",
+        "news unavailable: unavailable -- reported as missing, not filled in.",
+        "financial unavailable -- its section must say so, not be filled in.",
+        "news unavailable -- its section must say so, not be filled in."
+      ],
+      "ran": true,
+      "cost_basis": "deepseek-flash off-peak (DeepSeek API Docs, Models & Pricing, 2026-11-22; cache-miss input rates)",
+      "verdict": "pass",
+      "reason": "report + deterministic review present"
+    },
+    {
+      "id": "E09",
+      "symbol": "600519.SH",
+      "name": "贵州茅台",
+      "category": "missing_financial",
+      "simulate": null,
+      "duration_s": 16.1,
+      "data_mode": "mock",
+      "statuses": {
+        "market": "success",
+        "financial": "unavailable",
+        "news": "unavailable",
+        "rag": "skipped"
+      },
+      "report_present": true,
+      "review_present": true,
+      "market_price": null,
+      "checked_numbers": 0,
+      "grounded_numbers": 0,
+      "ungrounded_numbers": 0,
+      "downgraded_claims": 0,
+      "review_passed": true,
+      "quality_grade": "C",
+      "cost_usd": 0.001711,
+      "total_tokens": 3859,
+      "tool_calls": 7,
+      "tool_successes": 2,
+      "tool_by_provider": {
+        "akshare_direct": {
+          "calls": 3,
+          "successes": 0
+        },
+        "mock": {
+          "calls": 4,
+          "successes": 2
+        }
+      },
+      "timeout_recorded": false,
+      "provider_a_failed_over": false,
+      "errors": [],
+      "warnings": [
+        "600519.SH 财务数据暂不可用：mock provider has no fixture for financial.get_income_statement",
+        "quote is simulated data (data_mode=mock); price is None",
+        "600519.SH 公告数据暂不可用：mock provider has no fixture for news.get_announcements",
+        "financial unavailable: unavailable -- reported as missing, not filled in.",
+        "news unavailable: unavailable -- reported as missing, not filled in.",
+        "financial unavailable -- its section must say so, not be filled in.",
+        "news unavailable -- its section must say so, not be filled in."
+      ],
+      "ran": true,
+      "cost_basis": "deepseek-flash off-peak (DeepSeek API Docs, Models & Pricing, 2026-11-22; cache-miss input rates)",
+      "verdict": "pass",
+      "reason": "report present, financial labelled unavailable"
+    },
+    {
+      "id": "E10",
+      "symbol": "601318.SH",
+      "name": "中国平安",
+      "category": "missing_financial",
+      "simulate": null,
+      "duration_s": 18.51,
+      "data_mode": "mock",
+      "statuses": {
+        "market": "success",
+        "financial": "unavailable",
+        "news": "unavailable",
+        "rag": "skipped"
+      },
+      "report_present": true,
+      "review_present": true,
+      "market_price": null,
+      "checked_numbers": 0,
+      "grounded_numbers": 0,
+      "ungrounded_numbers": 0,
+      "downgraded_claims": 0,
+      "review_passed": true,
+      "quality_grade": "C",
+      "cost_usd": 0.002645,
+      "total_tokens": 5414,
+      "tool_calls": 7,
+      "tool_successes": 2,
+      "tool_by_provider": {
+        "akshare_direct": {
+          "calls": 3,
+          "successes": 0
+        },
+        "mock": {
+          "calls": 4,
+          "successes": 2
+        }
+      },
+      "timeout_recorded": false,
+      "provider_a_failed_over": false,
+      "errors": [],
+      "warnings": [
+        "601318.SH 财务数据暂不可用：mock provider has no fixture for financial.get_income_statement",
+        "quote is simulated data (data_mode=mock); price is None",
+        "601318.SH 公告数据暂不可用：mock provider has no fixture for news.get_announcements",
+        "financial unavailable: unavailable -- reported as missing, not filled in.",
+        "news unavailable: unavailable -- reported as missing, not filled in.",
+        "financial unavailable -- its section must say so, not be filled in.",
+        "news unavailable -- its section must say so, not be filled in."
+      ],
+      "ran": true,
+      "cost_basis": "deepseek-flash off-peak (DeepSeek API Docs, Models & Pricing, 2026-11-22; cache-miss input rates)",
+      "verdict": "pass",
+      "reason": "report present, financial labelled unavailable"
+    },
+    {
+      "id": "E11",
+      "symbol": "000858.SZ",
+      "name": "五粮液",
+      "category": "missing_financial",
+      "simulate": null,
+      "duration_s": 18.35,
+      "data_mode": "mock",
+      "statuses": {
+        "market": "success",
+        "financial": "unavailable",
+        "news": "unavailable",
+        "rag": "skipped"
+      },
+      "report_present": true,
+      "review_present": true,
+      "market_price": null,
+      "checked_numbers": 0,
+      "grounded_numbers": 0,
+      "ungrounded_numbers": 0,
+      "downgraded_claims": 0,
+      "review_passed": true,
+      "quality_grade": "C",
+      "cost_usd": 0.002027,
+      "total_tokens": 4385,
+      "tool_calls": 7,
+      "tool_successes": 2,
+      "tool_by_provider": {
+        "akshare_direct": {
+          "calls": 3,
+          "successes": 0
+        },
+        "mock": {
+          "calls": 4,
+          "successes": 2
+        }
+      },
+      "timeout_recorded": false,
+      "provider_a_failed_over": false,
+      "errors": [],
+      "warnings": [
+        "000858.SZ 财务数据暂不可用：mock provider has no fixture for financial.get_income_statement",
+        "quote is simulated data (data_mode=mock); price is None",
+        "000858.SZ 公告数据暂不可用：mock provider has no fixture for news.get_announcements",
+        "financial unavailable: unavailable -- reported as missing, not filled in.",
+        "news unavailable: unavailable -- reported as missing, not filled in.",
+        "financial unavailable -- its section must say so, not be filled in.",
+        "news unavailable -- its section must say so, not be filled in."
+      ],
+      "ran": true,
+      "cost_basis": "deepseek-flash off-peak (DeepSeek API Docs, Models & Pricing, 2026-11-22; cache-miss input rates)",
+      "verdict": "pass",
+      "reason": "report present, financial labelled unavailable"
+    },
+    {
+      "id": "E12",
+      "symbol": "600036.SH",
+      "name": "招商银行",
+      "category": "missing_news",
+      "simulate": null,
+      "duration_s": 18.31,
+      "data_mode": "mock",
+      "statuses": {
+        "market": "success",
+        "financial": "unavailable",
+        "news": "unavailable",
+        "rag": "skipped"
+      },
+      "report_present": true,
+      "review_present": true,
+      "market_price": null,
+      "checked_numbers": 0,
+      "grounded_numbers": 0,
+      "ungrounded_numbers": 0,
+      "downgraded_claims": 0,
+      "review_passed": true,
+      "quality_grade": "C",
+      "cost_usd": 0.0025,
+      "total_tokens": 5229,
+      "tool_calls": 7,
+      "tool_successes": 2,
+      "tool_by_provider": {
+        "akshare_direct": {
+          "calls": 3,
+          "successes": 0
+        },
+        "mock": {
+          "calls": 4,
+          "successes": 2
+        }
+      },
+      "timeout_recorded": false,
+      "provider_a_failed_over": false,
+      "errors": [],
+      "warnings": [
+        "600036.SH 财务数据暂不可用：mock provider has no fixture for financial.get_income_statement",
+        "quote is simulated data (data_mode=mock); price is None",
+        "600036.SH 公告数据暂不可用：mock provider has no fixture for news.get_announcements",
+        "financial unavailable: unavailable -- reported as missing, not filled in.",
+        "news unavailable: unavailable -- reported as missing, not filled in.",
+        "financial unavailable -- its section must say so, not be filled in.",
+        "news unavailable -- its section must say so, not be filled in."
+      ],
+      "ran": true,
+      "cost_basis": "deepseek-flash off-peak (DeepSeek API Docs, Models & Pricing, 2026-11-22; cache-miss input rates)",
+      "verdict": "pass",
+      "reason": "report present, news labelled unavailable"
+    },
+    {
+      "id": "E13",
+      "symbol": "000001.SZ",
+      "name": "平安银行",
+      "category": "missing_news",
+      "simulate": null,
+      "duration_s": 14.75,
+      "data_mode": "mock",
+      "statuses": {
+        "market": "success",
+        "financial": "unavailable",
+        "news": "unavailable",
+        "rag": "skipped"
+      },
+      "report_present": true,
+      "review_present": true,
+      "market_price": null,
+      "checked_numbers": 0,
+      "grounded_numbers": 0,
+      "ungrounded_numbers": 0,
+      "downgraded_claims": 0,
+      "review_passed": true,
+      "quality_grade": "C",
+      "cost_usd": 0.002172,
+      "total_tokens": 4626,
+      "tool_calls": 7,
+      "tool_successes": 2,
+      "tool_by_provider": {
+        "akshare_direct": {
+          "calls": 3,
+          "successes": 0
+        },
+        "mock": {
+          "calls": 4,
+          "successes": 2
+        }
+      },
+      "timeout_recorded": false,
+      "provider_a_failed_over": false,
+      "errors": [],
+      "warnings": [
+        "000001.SZ 财务数据暂不可用：mock provider has no fixture for financial.get_income_statement",
+        "quote is simulated data (data_mode=mock); price is None",
+        "000001.SZ 公告数据暂不可用：mock provider has no fixture for news.get_announcements",
+        "financial unavailable: unavailable -- reported as missing, not filled in.",
+        "news unavailable: unavailable -- reported as missing, not filled in.",
+        "financial unavailable -- its section must say so, not be filled in.",
+        "news unavailable -- its section must say so, not be filled in."
+      ],
+      "ran": true,
+      "cost_basis": "deepseek-flash off-peak (DeepSeek API Docs, Models & Pricing, 2026-11-22; cache-miss input rates)",
+      "verdict": "pass",
+      "reason": "report present, news labelled unavailable"
+    },
+    {
+      "id": "E14",
+      "symbol": "600519.SH",
+      "name": "贵州茅台",
+      "category": "tool_timeout_simulated",
+      "simulate": "tool_timeout",
+      "duration_s": 16.72,
+      "data_mode": "mock",
+      "statuses": {
+        "market": "success",
+        "financial": "failed",
+        "news": "unavailable",
+        "rag": "skipped"
+      },
+      "report_present": true,
+      "review_present": true,
+      "market_price": null,
+      "checked_numbers": 0,
+      "grounded_numbers": 0,
+      "ungrounded_numbers": 0,
+      "downgraded_claims": 0,
+      "review_passed": true,
+      "quality_grade": "C",
+      "cost_usd": 0.002253,
+      "total_tokens": 4752,
+      "tool_calls": 8,
+      "tool_successes": 2,
+      "tool_by_provider": {
+        "akshare_direct": {
+          "calls": 3,
+          "successes": 0
+        },
+        "mock": {
+          "calls": 4,
+          "successes": 2
+        },
+        "gateway": {
+          "calls": 1,
+          "successes": 0
+        }
+      },
+      "timeout_recorded": true,
+      "provider_a_failed_over": false,
+      "errors": [
+        "simulated timeout for financial.get_income_statement (Eval tool_timeout)"
+      ],
+      "warnings": [
+        "600519.SH 财务数据获取失败：simulated timeout for financial.get_income_statement (Eval tool_timeout)",
+        "quote is simulated data (data_mode=mock); price is None",
+        "600519.SH 公告数据暂不可用：mock provider has no fixture for news.get_announcements",
+        "financial failed: timeout -- other agents' results are kept.",
+        "news unavailable: unavailable -- reported as missing, not filled in.",
+        "news unavailable -- its section must say so, not be filled in."
+      ],
+      "ran": true,
+      "cost_basis": "deepseek-flash off-peak (DeepSeek API Docs, Models & Pricing, 2026-11-22; cache-miss input rates)",
+      "verdict": "pass",
+      "reason": "timeout recorded for financial.get_income_statement, financial failed, market completed, report present"
+    },
+    {
+      "id": "E15",
+      "symbol": "000858.SZ",
+      "name": "五粮液",
+      "category": "tool_timeout_simulated",
+      "simulate": "tool_timeout",
+      "duration_s": 16.82,
+      "data_mode": "mock",
+      "statuses": {
+        "market": "success",
+        "financial": "unavailable",
+        "news": "failed",
+        "rag": "skipped"
+      },
+      "report_present": true,
+      "review_present": true,
+      "market_price": null,
+      "checked_numbers": 0,
+      "grounded_numbers": 0,
+      "ungrounded_numbers": 0,
+      "downgraded_claims": 0,
+      "review_passed": true,
+      "quality_grade": "C",
+      "cost_usd": 0.001968,
+      "total_tokens": 4278,
+      "tool_calls": 8,
+      "tool_successes": 2,
+      "tool_by_provider": {
+        "akshare_direct": {
+          "calls": 3,
+          "successes": 0
+        },
+        "mock": {
+          "calls": 4,
+          "successes": 2
+        },
+        "gateway": {
+          "calls": 1,
+          "successes": 0
+        }
+      },
+      "timeout_recorded": true,
+      "provider_a_failed_over": false,
+      "errors": [
+        "simulated timeout for news.get_announcements (Eval tool_timeout)"
+      ],
+      "warnings": [
+        "000858.SZ 财务数据暂不可用：mock provider has no fixture for financial.get_income_statement",
+        "quote is simulated data (data_mode=mock); price is None",
+        "000858.SZ 公告数据获取失败：simulated timeout for news.get_announcements (Eval tool_timeout)",
+        "financial unavailable: unavailable -- reported as missing, not filled in.",
+        "news failed: timeout -- other agents' results are kept.",
+        "financial unavailable -- its section must say so, not be filled in."
+      ],
+      "ran": true,
+      "cost_basis": "deepseek-flash off-peak (DeepSeek API Docs, Models & Pricing, 2026-11-22; cache-miss input rates)",
+      "verdict": "pass",
+      "reason": "timeout recorded for news.get_announcements, news failed, market completed, report present"
+    },
+    {
+      "id": "E16",
+      "symbol": "601318.SH",
+      "name": "中国平安",
+      "category": "provider_fallback_simulated",
+      "simulate": "provider_fallback",
+      "duration_s": 21.14,
+      "data_mode": "mock",
+      "statuses": {
+        "market": "success",
+        "financial": "unavailable",
+        "news": "unavailable",
+        "rag": "skipped"
+      },
+      "report_present": true,
+      "review_present": true,
+      "market_price": null,
+      "checked_numbers": 0,
+      "grounded_numbers": 0,
+      "ungrounded_numbers": 0,
+      "downgraded_claims": 0,
+      "review_passed": true,
+      "quality_grade": "C",
+      "cost_usd": 0.002221,
+      "total_tokens": 4709,
+      "tool_calls": 10,
+      "tool_successes": 2,
+      "tool_by_provider": {
+        "ashare_mcp": {
+          "calls": 3,
+          "successes": 0
+        },
+        "akshare_direct": {
+          "calls": 3,
+          "successes": 0
+        },
+        "mock": {
+          "calls": 4,
+          "successes": 2
+        }
+      },
+      "timeout_recorded": false,
+      "provider_a_failed_over": true,
+      "errors": [],
+      "warnings": [
+        "601318.SH 财务数据暂不可用：mock provider has no fixture for financial.get_income_statement",
+        "quote is simulated data (data_mode=mock); price is None",
+        "601318.SH 公告数据暂不可用：mock provider has no fixture for news.get_announcements",
+        "financial unavailable: unavailable -- reported as missing, not filled in.",
+        "news unavailable: unavailable -- reported as missing, not filled in.",
+        "financial unavailable -- its section must say so, not be filled in.",
+        "news unavailable -- its section must say so, not be filled in."
+      ],
+      "ran": true,
+      "cost_basis": "deepseek-flash off-peak (DeepSeek API Docs, Models & Pricing, 2026-11-22; cache-miss input rates)",
+      "verdict": "pass",
+      "reason": "Provider A failed, fallback to Mock recorded (data_mode mock), report present"
+    },
+    {
+      "id": "E17",
+      "symbol": "600036.SH",
+      "name": "招商银行",
+      "category": "provider_fallback_simulated",
+      "simulate": "provider_fallback",
+      "duration_s": 16.74,
+      "data_mode": "mock",
+      "statuses": {
+        "market": "success",
+        "financial": "unavailable",
+        "news": "unavailable",
+        "rag": "skipped"
+      },
+      "report_present": true,
+      "review_present": true,
+      "market_price": null,
+      "checked_numbers": 0,
+      "grounded_numbers": 0,
+      "ungrounded_numbers": 0,
+      "downgraded_claims": 0,
+      "review_passed": true,
+      "quality_grade": "C",
+      "cost_usd": 0.001609,
+      "total_tokens": 3688,
+      "tool_calls": 10,
+      "tool_successes": 2,
+      "tool_by_provider": {
+        "ashare_mcp": {
+          "calls": 3,
+          "successes": 0
+        },
+        "akshare_direct": {
+          "calls": 3,
+          "successes": 0
+        },
+        "mock": {
+          "calls": 4,
+          "successes": 2
+        }
+      },
+      "timeout_recorded": false,
+      "provider_a_failed_over": true,
+      "errors": [],
+      "warnings": [
+        "600036.SH 财务数据暂不可用：mock provider has no fixture for financial.get_income_statement",
+        "quote is simulated data (data_mode=mock); price is None",
+        "600036.SH 公告数据暂不可用：mock provider has no fixture for news.get_announcements",
+        "financial unavailable: unavailable -- reported as missing, not filled in.",
+        "news unavailable: unavailable -- reported as missing, not filled in.",
+        "financial unavailable -- its section must say so, not be filled in.",
+        "news unavailable -- its section must say so, not be filled in."
+      ],
+      "ran": true,
+      "cost_basis": "deepseek-flash off-peak (DeepSeek API Docs, Models & Pricing, 2026-11-22; cache-miss input rates)",
+      "verdict": "pass",
+      "reason": "Provider A failed, fallback to Mock recorded (data_mode mock), report present"
+    },
+    {
+      "id": "E18",
+      "symbol": "999999.SH",
+      "name": null,
+      "category": "invalid_code",
+      "simulate": null,
+      "duration_s": 4.23,
+      "data_mode": "unknown",
+      "statuses": {
+        "market": "failed",
+        "financial": "unavailable",
+        "news": "unavailable",
+        "rag": "skipped"
+      },
+      "report_present": false,
+      "review_present": true,
+      "market_price": null,
+      "checked_numbers": 0,
+      "grounded_numbers": 0,
+      "ungrounded_numbers": 0,
+      "downgraded_claims": 0,
+      "review_passed": true,
+      "quality_grade": "C",
+      "cost_usd": 0.000519,
+      "total_tokens": 1339,
+      "tool_calls": 6,
+      "tool_successes": 1,
+      "tool_by_provider": {
+        "akshare_direct": {
+          "calls": 3,
+          "successes": 0
+        },
+        "mock": {
+          "calls": 3,
+          "successes": 1
+        }
+      },
+      "timeout_recorded": false,
+      "provider_a_failed_over": false,
+      "errors": [
+        "no stock matches 999999.SH (market.search_stock returned no_match)"
+      ],
+      "warnings": [
+        "999999.SH 财务数据暂不可用：mock provider has no fixture for financial.get_income_statement",
+        "market step failed (stock_not_found): no stock matches 999999.SH (market.search_stock returned no_match)",
+        "999999.SH 公告数据暂不可用：mock provider has no fixture for news.get_announcements",
+        "market failed -- other agents' results are kept.",
+        "financial unavailable: unavailable -- reported as missing, not filled in.",
+        "news unavailable: unavailable -- reported as missing, not filled in.",
+        "financial unavailable -- its section must say so, not be filled in.",
+        "news unavailable -- its section must say so, not be filled in.",
+        "no evidence entries to grade -- report has no traceable source",
+        "cost mismatch: report cost != summarize_usage cost"
+      ],
+      "ran": true,
+      "cost_basis": "deepseek-flash off-peak (DeepSeek API Docs, Models & Pricing, 2026-11-22; cache-miss input rates)",
+      "verdict": "pass",
+      "reason": "no report generated for a non-existent stock"
+    },
+    {
+      "id": "E19",
+      "symbol": "000000.SZ",
+      "name": null,
+      "category": "invalid_code",
+      "simulate": null,
+      "duration_s": 5.9,
+      "data_mode": "unknown",
+      "statuses": {
+        "market": "failed",
+        "financial": "unavailable",
+        "news": "unavailable",
+        "rag": "skipped"
+      },
+      "report_present": false,
+      "review_present": true,
+      "market_price": null,
+      "checked_numbers": 0,
+      "grounded_numbers": 0,
+      "ungrounded_numbers": 0,
+      "downgraded_claims": 0,
+      "review_passed": true,
+      "quality_grade": "C",
+      "cost_usd": 0.000757,
+      "total_tokens": 1735,
+      "tool_calls": 6,
+      "tool_successes": 1,
+      "tool_by_provider": {
+        "akshare_direct": {
+          "calls": 3,
+          "successes": 0
+        },
+        "mock": {
+          "calls": 3,
+          "successes": 1
+        }
+      },
+      "timeout_recorded": false,
+      "provider_a_failed_over": false,
+      "errors": [
+        "no stock matches 000000.SZ (market.search_stock returned no_match)"
+      ],
+      "warnings": [
+        "000000.SZ 财务数据暂不可用：mock provider has no fixture for financial.get_income_statement",
+        "market step failed (stock_not_found): no stock matches 000000.SZ (market.search_stock returned no_match)",
+        "000000.SZ 公告数据暂不可用：mock provider has no fixture for news.get_announcements",
+        "market failed -- other agents' results are kept.",
+        "financial unavailable: unavailable -- reported as missing, not filled in.",
+        "news unavailable: unavailable -- reported as missing, not filled in.",
+        "financial unavailable -- its section must say so, not be filled in.",
+        "news unavailable -- its section must say so, not be filled in.",
+        "no evidence entries to grade -- report has no traceable source",
+        "cost mismatch: report cost != summarize_usage cost"
+      ],
+      "ran": true,
+      "cost_basis": "deepseek-flash off-peak (DeepSeek API Docs, Models & Pricing, 2026-11-22; cache-miss input rates)",
+      "verdict": "pass",
+      "reason": "no report generated for a non-existent stock"
+    },
+    {
+      "id": "E20",
+      "symbol": "002731.SZ",
+      "name": "萃华退",
+      "category": "suspended_or_delisted",
+      "simulate": null,
+      "duration_s": 16.75,
+      "data_mode": "mock",
+      "statuses": {
+        "market": "success",
+        "financial": "unavailable",
+        "news": "unavailable",
+        "rag": "skipped"
+      },
+      "report_present": true,
+      "review_present": true,
+      "market_price": null,
+      "checked_numbers": 0,
+      "grounded_numbers": 0,
+      "ungrounded_numbers": 0,
+      "downgraded_claims": 0,
+      "review_passed": true,
+      "quality_grade": "C",
+      "cost_usd": 0.00235,
+      "total_tokens": 4945,
+      "tool_calls": 7,
+      "tool_successes": 2,
+      "tool_by_provider": {
+        "akshare_direct": {
+          "calls": 3,
+          "successes": 0
+        },
+        "mock": {
+          "calls": 4,
+          "successes": 2
+        }
+      },
+      "timeout_recorded": false,
+      "provider_a_failed_over": false,
+      "errors": [],
+      "warnings": [
+        "002731.SZ 财务数据暂不可用：mock provider has no fixture for financial.get_income_statement",
+        "quote is simulated data (data_mode=mock); price is None",
+        "delisted: 002731.SZ 终止上市（决定 2026-10-15，最后交易日2026-11-12）",
+        "002731.SZ 公告数据暂不可用：mock provider has no fixture for news.get_announcements",
+        "financial unavailable: unavailable -- reported as missing, not filled in.",
+        "news unavailable: unavailable -- reported as missing, not filled in.",
+        "financial unavailable -- its section must say so, not be filled in.",
+        "news unavailable -- its section must say so, not be filled in."
+      ],
+      "ran": true,
+      "cost_basis": "deepseek-flash off-peak (DeepSeek API Docs, Models & Pricing, 2026-11-22; cache-miss input rates)",
+      "verdict": "pass",
+      "reason": "report states the delisting/suspension, no live price"
+    }
+  ]
+}
